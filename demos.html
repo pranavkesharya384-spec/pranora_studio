@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Demos | Pranora Studio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#071a14;color:#f5f8f5}
+a{text-decoration:none;color:inherit}
+header{padding:18px 7%;background:#071a14;border-bottom:1px solid #294536;position:sticky;top:0}
+nav{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:23px;font-weight:900;color:#b8ef91}
+nav ul{display:flex;gap:22px;list-style:none}
+nav a:hover{color:#b8ef91}
+.menu{display:none;background:none;border:0;color:white;font-size:25px}
+main{padding:75px 7%;max-width:1200px;margin:auto}
+.tag{color:#b8ef91;font-size:12px;letter-spacing:3px;font-weight:bold}
+h1{font-size:clamp(35px,6vw,55px);margin:15px 0}
+p{color:#b5c8bb;line-height:1.8}
+.search{text-align:center;margin:30px 0}
+input{width:min(100%,400px);padding:14px;background:#10271e;border:1px solid #416348;border-radius:8px;color:white;font-size:15px}
+.filters{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:20px 0 35px}
+button.filter{padding:10px 17px;background:#10271e;border:1px solid #416348;border-radius:25px;color:white;cursor:pointer}
+button.active{background:#b8ef91;color:#10251a}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#10271e;border:1px solid #294536;border-radius:13px;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-5px);border-color:#b8ef91}
+.visual{height:170px;display:flex;align-items:center;justify-content:center;font-size:55px;background:linear-gradient(135deg,#24533b,#10271e)}
+.info{padding:22px}
+.info h3{margin-bottom:10px}
+.info p{font-size:14px}
+.label{display:inline-block;margin-top:14px;color:#b8ef91;font-size:11px;letter-spacing:1px}
+footer{text-align:center;padding:25px;border-top:1px solid #294536;color:#b5c8bb}
+@media(max-width:650px){
+.menu{display:block}
+nav ul{display:none;position:absolute;top:60px;left:0;width:100%;background:#071a14;padding:20px;flex-direction:column;text-align:center}
+nav ul.show{display:flex}
+main{padding:55px 6%}
+}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<a class="logo" href="index.html">PRANORA STUDIO.</a>
+<button class="menu" onclick="document.getElementById('links').classList.toggle('show')">☰</button>
+<ul id="links">
+<li><a href="index.html">Home</a></li>
+<li><a href="demos.html">Demos</a></li>
+<li><a href="pricing.html">Pricing</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<div class="tag">OUR DESIGN COLLECTION</div>
+<h1>Explore Website Demos.</h1>
+<p>Discover website design concepts for different businesses. Choose a category and explore the possibilities for your brand.</p>
+
+<div class="search">
+<input id="search" type="search" placeholder="Search website demos..." oninput="filterCards()">
+</div>
+
+<div class="filters">
+<button class="filter active" onclick="setFilter('all',this)">All</button>
+<button class="filter" onclick="setFilter('food',this)">Food</button>
+<button class="filter" onclick="setFilter('education',this)">Education</button>
+<button class="filter" onclick="setFilter('fashion',this)">Fashion</button>
+<button class="filter" onclick="setFilter('health',this)">Health</button>
+<button class="filter" onclick="setFilter('business',this)">Business</button>
+<button class="filter" onclick="setFilter('creative',this)">Creative</button>
+</div>
+
+<div class="cards" id="cards">
+
+<div class="card" data-category="food">
+<div class="visual">🍽️</div>
+<div class="info"><h3>Restaurant Website</h3><p>A modern design concept for restaurants with menu and contact sections.</p><span class="label">FOOD & DINING</span></div>
+</div>
+
+<div class="card" data-category="food">
+<div class="visual">☕</div>
+<div class="info"><h3>Cafe Website</h3><p>A welcoming concept for cafes, coffee shops and bakeries.</p><span class="label">FOOD & DINING</span></div>
+</div>
+
+<div class="card" data-category="education">
+<div class="visual">🎓</div>
+<div class="info"><h3>Coaching Website</h3><p>A professional concept for institutes, tutors and online classes.</p><span class="label">EDUCATION</span></div>
+</div>
+
+<div class="card" data-category="fashion">
+<div class="visual">👗</div>
+<div class="info"><h3>Boutique Website</h3><p>A stylish design concept for fashion brands and boutiques.</p><span class="label">FASHION</span></div>
+</div>
+
+<div class="card" data-category="health">
+<div class="visual">🏥</div>
+<div class="info"><h3>Clinic Website</h3><p>A clean concept for clinics and healthcare professionals.</p><span class="label">HEALTHCARE</span></div>
+</div>
+
+<div class="card" data-category="health">
+<div class="visual">💪</div>
+<div class="info"><h3>Gym Website</h3><p>A fitness-focused concept for gyms and training studios.</p><span class="label">FITNESS</span></div>
+</div>
+
+<div class="card" data-category="business">
+<div class="visual">🏠</div>
+<div class="info"><h3>Real Estate Website</h3><p>A property showcase concept for real estate businesses.</p><span class="label">BUSINESS</span></div>
+</div>
+
+<div class="card" data-category="creative">
+<div class="visual">📸</div>
+<div class="info"><h3>Photography Website</h3><p>A portfolio concept for photographers and creative professionals.</p><span class="label">CREATIVE</span></div>
+</div>
+
+</div>
+<p id="empty" style="display:none;text-align:center;margin-top:25px">No matching demos found.</p>
+</main>
+
+<footer>
+<p>© 2026 Pranora Studio. All rights reserved.</p>
+</footer>
+
+<script>
+let current='all';
+function setFilter(category,button){
+ current=category;
+ document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
+ button.classList.add('active');
+ filterCards();
+}
+function filterCards(){
+ let query=document.getElementById('search').value.toLowerCase();
+ let visible=0;
+ document.querySelectorAll('.card').forEach(card=>{
+  let match=(current==='all'||card.dataset.category===current)&&card.innerText.toLowerCase().includes(query);
+  card.style.display=match?'block':'none';
+  if(match)visible++;
+ });
+ document.getElementById('empty').style.display=visible?'none':'block';
+}
+</script>
+</body>
+</html>
