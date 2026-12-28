@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pranora Studio | Fast Websites for Local Businesses</title>
+<meta name="description" content="Pranora Studio builds fast, mobile-first websites for cafes, boutiques, clinics, and coaching centers in Patna.">
+<meta property="og:title" content="Pranora Studio | Fast Websites for Local Businesses">
+<meta property="og:description" content="Fast, mobile-first websites for cafes, boutiques, clinics, and coaching centers in Patna.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23070a09'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Arial' font-weight='bold' fill='%232ee06f' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#070a09;--surface:#101613;--card:#111714;--text:#f3f4f6;--muted:#a7b0aa;--accent:#2ee06f;--accent2:#22c55e;--border:#223028}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 85% 10%,rgba(34,197,94,.18),transparent 60%),var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+header{position:sticky;top:0;z-index:100;background:rgba(7,10,9,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.nav{max-width:1180px;margin:auto;padding:14px 22px;display:flex;justify-content:space-between;align-items:center;gap:18px}
+.brand{display:flex;align-items:center;gap:11px;color:var(--text);text-decoration:none}
+.logo{width:44px;height:44px;border:1.5px solid var(--accent);border-radius:11px;display:flex;align-items:center;justify-content:center;color:var(--accent);font-size:1.45rem;font-weight:800;box-shadow:0 0 22px rgba(46,224,111,.25)}
+.brand b{font-size:1.28rem;line-height:1.1}.brand b span{color:var(--accent)}
+.brand small{display:block;color:var(--muted);font-size:.68rem;font-weight:400;letter-spacing:.4px}
+.nav-links{display:flex;gap:24px;align-items:center}
+.nav-links a{color:#d7ddd9;text-decoration:none;font-size:.93rem}
+.nav-links a:hover{color:var(--accent)}
+.btn{display:inline-block;background:linear-gradient(180deg,#3be57a,#22c55e);color:#06130b;padding:11px 20px;border-radius:10px;font-weight:700;font-size:.94rem;text-decoration:none;border:1px solid transparent;cursor:pointer;box-shadow:0 8px 24px rgba(34,197,94,.22)}
+.btn:hover{filter:brightness(1.07)}
+.btn-ghost{background:rgba(255,255,255,.02);color:var(--text);border-color:#334139;box-shadow:none}
+.menu-btn{display:none;background:none;border:none;color:var(--text);font-size:1.5rem;cursor:pointer}
+section{max-width:1180px;margin:auto;padding:66px 22px}
+.hero{display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center;padding:76px 22px 66px}
+.badge{display:inline-flex;gap:7px;font-size:.83rem;color:#bff5d2;background:rgba(34,197,94,.1);border:1px solid rgba(46,224,111,.45);padding:6px 14px;border-radius:9px;margin-bottom:22px}
+.hero h1{font-size:clamp(2.5rem,5.4vw,4.35rem);line-height:1.06;letter-spacing:-1.5px;margin-bottom:20px}
+.hero h1 .dot{color:var(--accent)}
+.underline{position:relative;white-space:nowrap}
+.underline::after{content:"";position:absolute;left:2px;right:0;bottom:-7px;height:6px;border-bottom:4px solid var(--accent);border-radius:50%;transform:rotate(-1deg)}
+.hero p{color:var(--muted);max-width:540px;margin-bottom:28px;font-size:1.04rem}
+.hero p b{color:var(--text)}
+.actions{display:flex;gap:13px;flex-wrap:wrap}
+.mock{position:relative;min-height:430px}
+.browser{position:absolute;right:0;top:28px;width:88%;background:#f7f5f0;color:#17201a;border-radius:16px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5);border:1px solid #2b3a31}
+.browser-top{background:#141a17;color:#cbd5cf;padding:10px 14px;font-size:.72rem;display:flex;justify-content:space-between}
+.cafe-hero{background:linear-gradient(120deg,#1d2b21,#3a2d20 60%,#17251b);color:#fff;padding:42px 26px 34px}
+.cafe-hero h3{font-size:1.55rem}.cafe-hero p{color:#e5e7eb;font-size:.86rem;margin:4px 0 16px}
+.cafe-hero span{background:var(--accent);color:#06130b;padding:7px 13px;border-radius:7px;font-size:.78rem;font-weight:700}
+.menu-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:16px}
+.menu-row div{background:#fff;border:1px solid #e5e0d5;border-radius:10px;padding:12px;font-size:.8rem}
+.menu-row b{display:block}.menu-row i{color:var(--accent2);font-style:normal;font-weight:700}
+.phone{position:absolute;left:0;bottom:18px;width:132px;background:#fff;color:#17201a;border:6px solid #111;border-radius:24px;padding:14px 11px;box-shadow:0 24px 50px rgba(0,0,0,.5);font-size:.68rem}
+.phone b{display:block;font-size:.78rem;margin-bottom:8px}.phone div{padding:6px 0;border-bottom:1px solid #eee}
+.float{position:absolute;background:rgba(18,25,21,.94);border:1px solid #2d3d34;border-radius:13px;padding:12px 15px;font-size:.8rem;box-shadow:0 18px 40px rgba(0,0,0,.45);backdrop-filter:blur(8px)}
+.float small{display:block;color:var(--muted)}
+.float.wa{right:0;top:0}.float.ready{left:92px;bottom:0}.float.google{right:0;bottom:42px;max-width:205px}
+.float .green{color:var(--accent);font-weight:800}
+.eyebrow{color:var(--accent);font-size:.78rem;font-weight:800;letter-spacing:2.2px;text-transform:uppercase;margin-bottom:8px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}
+.section-head h2{font-size:2rem;line-height:1.15}
+.section-head h2::after{content:"";display:block;width:54px;height:3px;background:var(--accent);border-radius:3px;margin-top:10px}
+.section-head p{color:var(--muted);font-size:.94rem;max-width:430px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:18px}
+.card{background:linear-gradient(180deg,rgba(46,224,111,.045),transparent),var(--card);border:1px solid var(--border);border-radius:16px;padding:24px}
+.card:hover{border-color:rgba(46,224,111,.65)}
+.icon{width:52px;height:52px;border-radius:13px;background:rgba(34,197,94,.14);border:1px solid rgba(46,224,111,.25);display:flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:17px}
+.card h3{margin-bottom:8px;font-size:1.08rem}
+.card p{color:var(--muted);font-size:.92rem;margin-bottom:15px}
+.tag{display:inline-block;font-size:.74rem;color:var(--accent);margin-bottom:9px;font-weight:700;text-transform:uppercase;letter-spacing:.6px}
+.pill{display:inline-block;background:rgba(255,255,255,.06);border:1px solid var(--border);color:#d7ddd9;border-radius:7px;padding:4px 10px;font-size:.76rem;margin-top:13px}
+.card a{color:var(--accent);text-decoration:none;font-weight:650}
+.card a:not(.btn):hover{text-decoration:underline}
+.card a.btn{color:#06130b;display:block;text-align:center}
+.card a.btn-ghost{color:var(--text)}
+.about-head{display:flex;align-items:center;gap:18px;margin-bottom:28px}
+.avatar-wrap{position:relative;width:84px;height:84px;flex-shrink:0}
+.avatar-fallback{position:absolute;inset:0;border-radius:50%;background:rgba(34,197,94,.15);border:2px solid var(--accent);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-weight:700}
+.avatar-wrap img{position:absolute;inset:0;width:84px;height:84px;border-radius:50%;object-fit:cover;border:2px solid var(--accent)}
+.about-head h2{font-size:1.7rem}.about-head p{color:var(--muted);font-size:.95rem}
+.price{font-size:1.9rem;font-weight:750}.price span{font-size:.85rem;color:var(--muted);font-weight:400}
+.card ul{list-style:none;margin-bottom:20px}.card li{color:var(--muted);font-size:.92rem;padding:5px 0}
+.card li::before{content:"✓ ";color:var(--accent);font-weight:700}
+.card.popular{border-color:var(--accent)}
+.pricing-note{color:var(--muted);font-size:.85rem;margin-top:16px;text-align:center}
+.contact-box{background:linear-gradient(180deg,rgba(46,224,111,.07),transparent),var(--surface);border:1px solid var(--border);border-radius:18px;padding:36px 24px;text-align:center}
+.contact-box p{color:var(--muted);max-width:480px;margin:8px auto 22px}
+footer{border-top:1px solid var(--border);padding:24px 20px;text-align:center;color:var(--muted);font-size:.85rem}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.mock{min-height:410px;max-width:560px}}
+@media(max-width:720px){.menu-btn{display:block}.nav-links{display:none;position:absolute;top:72px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:flex-start;padding:18px 22px;gap:15px}.nav-links.open{display:flex;border-bottom:1px solid var(--border)}.section-head{display:block}.section-head p{margin-top:12px}.brand small{display:none}}
+@media(max-width:640px){.mock{min-height:auto;display:flex;flex-direction:column;gap:12px;max-width:none}.browser,.phone,.float{position:static;width:100%;max-width:none}.menu-row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a href="#top" class="brand"><span class="logo">P</span><b>Pranora <span>Studio</span><small>Websites &middot; Menus &middot; WhatsApp</small></b></a>
+<button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">&#9776;</button>
+<nav class="nav-links" id="navLinks">
+<a href="#top">Home</a><a href="#services">What I Build</a><a href="#work">Demos</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#contact">Contact</a>
+<a href="#contact" class="btn">Get a Website &rarr;</a>
+</nav></div></header>
+
+<main id="top">
+<section class="hero">
+<div>
+<div class="badge">&#128205; Patna Web Studio</div>
+<h1>Fast websites<br>for local <span class="underline">businesses</span><span class="dot">.</span></h1>
+<p>Clean, mobile-friendly landing pages, <b>digital menus</b>, and <b>WhatsApp booking</b> setups for cafes, boutiques, clinics, and coaching centers.</p>
+<div class="actions">
+<a href="#work" class="btn">See Demos &rarr;</a>
+<a href="https://wa.me/919472042101?text=Hi%20Pranora%20Studio%2C%20I%20want%20to%20know%20about%20a%20website%20for%20my%20business." class="btn btn-ghost" target="_blank" rel="noopener">Chat on WhatsApp</a>
+</div>
+</div>
+<div class="mock" aria-hidden="true">
+<div class="float wa"><span class="green">WhatsApp</span><b> New Booking</b><small>Demo preview</small></div>
+<div class="browser">
+<div class="browser-top"><span><b style="color:var(--accent)">P</b></span><span>Home &nbsp; Menu &nbsp; Pricing &nbsp; About</span></div>
+<div class="cafe-hero"><h3>Cafe Hideout</h3><p>Fresh Coffee. Good Vibes.</p><span>Order on WhatsApp</span></div>
+<div class="menu-row"><div><b>Cappuccino</b><i>₹149</i></div><div><b>Cold Coffee</b><i>₹179</i></div><div><b>Garlic Bread</b><i>₹129</i></div></div>
+</div>
+<div class="phone"><b>Cafe Hideout Menu</b><div>Cappuccino &nbsp; ₹149</div><div>Cold Coffee &nbsp; ₹179</div><div>Sandwich &nbsp; ₹119</div><div>Garlic Bread &nbsp; ₹129</div></div>
+<div class="float ready"><span class="green">✓ 100%</span><small>Mobile Ready</small></div>
+<div class="float google"><b>Google &amp; Local Setup</b><small>Google Maps, profile &amp; local listing help</small></div>
+</div>
+</section>
+
+<section id="services">
+<div class="section-head"><div><div class="eyebrow">• What I Build</div><h2>What I Build</h2></div>
+<p>Everything your business needs to get found, look trusted, and get more enquiries.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">&lt;/&gt;</div><h3>Landing Pages</h3><p>Clean, fast, mobile-friendly websites that turn visitors into enquiries.</p><a href="#pricing">Learn more &rarr;</a><br><span class="pill">From ₹4,999</span></div>
+<div class="card"><div class="icon">▤</div><h3>Digital Menus</h3><p>QR-ready menus for cafes &amp; restaurants. No printing, easy updates.</p><a href="#pricing">Learn more &rarr;</a><br><span class="pill">Perfect for cafes</span></div>
+<div class="card"><div class="icon">◉</div><h3>WhatsApp Booking</h3><p>One-tap booking &amp; enquiry setup directly on WhatsApp.</p><a href="#contact">Learn more &rarr;</a><br><span class="pill">Get more leads</span></div>
+<div class="card"><div class="icon">◎</div><h3>Google &amp; Local Setup</h3><p>Google Maps, profile &amp; local listing help so customers can find you.</p><a href="#contact">Learn more &rarr;</a><br><span class="pill">Be visible locally</span></div>
+</div>
+</section>
+
+<section id="work">
+<div class="section-head"><div><div class="eyebrow">• Demos</div><h2>Sample Demos</h2></div><p>Concept builds showing how local businesses can look online.</p></div>
+<div class="grid">
+<div class="card"><span class="tag">Cafe Demo</span><h3>Cafe Hideout (Concept)</h3><p>Interactive menu filter, best-selling combos, and WhatsApp reservation form.</p><a href="#contact">Demo Coming Soon &rarr;</a></div>
+<div class="card"><span class="tag">Coming Soon</span><h3>Boutique &amp; Clinic Demos</h3><p>More local business templates are on the way.</p></div>
+</div>
+</section>
+
+<section id="about">
+<div class="about-head">
+<div class="avatar-wrap"><div class="avatar-fallback" aria-hidden="true">PA</div><img src="profile.jpg" alt="Pranavkesh Arya, founder of Pranora Studio" onerror="this.remove()"></div>
+<div><h2>Hi, I am Pranavkesh Arya</h2><p>I run Pranora Studio from Patna. No agency, no middleman, you talk directly to the person building your website.</p></div>
+</div>
+<div class="grid">
+<div class="card"><span class="tag">See First, Pay Later</span><h3>Free Sample Layout</h3><p>I will show you a sample design for your business first. Pay only if you like it.</p></div>
+<div class="card"><span class="tag">Clear Process</span><h3>Ready in 3 to 5 Days</h3><p>Day 1 sample, Day 2 to 3 design and content, then your website goes live. Updates on WhatsApp.</p></div>
+<div class="card"><span class="tag">Local Support</span><h3>Patna Based</h3><p>Need a menu price changed or a photo added? One WhatsApp message is all it takes.</p></div>
+</div>
+</section>
+
+<section id="pricing">
+<div class="section-head"><div><div class="eyebrow">• Pricing</div><h2>Simple Pricing</h2></div><p>One-time payment. No monthly website charges.</p></div>
+<div class="grid">
+<div class="card"><span class="tag">Starter</span><div class="price">₹4,999 <span>/ one-time</span></div><p>For small shops starting online.</p><ul><li>1 page website</li><li>Mobile-friendly design</li><li>WhatsApp button</li><li>Google Maps location</li><li>Delivery in 3 days</li></ul><a href="https://wa.me/919472042101?text=Hi%20Pranora%20Studio%2C%20I%20want%20the%20Starter%20website%20plan." class="btn btn-ghost" target="_blank" rel="noopener">Choose Starter</a></div>
+<div class="card popular"><span class="tag">Most Popular</span><div class="price">₹8,999 <span>/ one-time</span></div><p>For cafes, clinics and coaching centers.</p><ul><li>Up to 5 pages / sections</li><li>Digital menu or service list</li><li>WhatsApp booking / inquiry</li><li>Photo gallery</li><li>Delivery in 5 days</li></ul><a href="https://wa.me/919472042101?text=Hi%20Pranora%20Studio%2C%20I%20want%20the%20Business%20website%20plan." class="btn" target="_blank" rel="noopener">Choose Business</a></div>
+<div class="card"><span class="tag">Premium</span><div class="price">₹14,999 <span>/ one-time</span></div><p>For businesses that want a complete look.</p><ul><li>Everything in Business</li><li>Custom design and branding</li><li>Online inquiry form</li><li>Basic Google search setup</li><li>1 month free support</li></ul><a href="https://wa.me/919472042101?text=Hi%20Pranora%20Studio%2C%20I%20want%20the%20Premium%20website%20plan." class="btn btn-ghost" target="_blank" rel="noopener">Choose Premium</a></div>
+</div>
+<p class="pricing-note">Custom domain and hosting are charged separately at actual cost. Free hosting setup is included.</p>
+</section>
+
+<section id="contact"><div class="contact-box">
+<h2>Need a website for your business?</h2>
+<p>Send a quick message on WhatsApp to see a free sample layout for your shop or cafe.</p>
+<a href="https://wa.me/919472042101?text=Hi%20Pranora%20Studio%2C%20I%20want%20to%20know%20about%20a%20website%20for%20my%20business." class="btn" target="_blank" rel="noopener">Message on WhatsApp</a>
+</div></section>
+</main>
+<footer><p>&copy; 2026 Pranora Studio &middot; Patna, Bihar</p></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+function closeMenu(){navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false')}
+menuBtn.addEventListener('click',()=>{const o=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',o)});
+navLinks.addEventListener('click',e=>{if(e.target.tagName==='A')closeMenu()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&navLinks.classList.contains('open')){closeMenu();menuBtn.focus()}});
+</script>
+</body>
+</html>
