@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Website Demos | Pranora Studio</title>
-
+<meta name="description" content="Explore website design demos by Pranora Studio.">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Arial,sans-serif;background:#071b14;color:#f2fff7}
@@ -20,15 +20,17 @@ nav a:hover{color:#9be7b2}
 .container{max-width:1100px;margin:auto;padding:25px 20px 70px}
 .search{display:block;width:100%;padding:14px;border-radius:10px;border:1px solid #315b45;background:#102d21;color:white;margin-bottom:25px;font-size:16px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.demo-card{background:#103326;border:1px solid #285a41;border-radius:15px;overflow:hidden;cursor:pointer;transition:.2s}
-.demo-card:hover{transform:translateY(-5px);border-color:#9be7b2}
-.visual{height:140px;background:#194a34;display:flex;align-items:center;justify-content:center;font-size:65px}
+.demo-card{background:#103326;border:1px solid #285a41;border-radius:15px;overflow:hidden;cursor:pointer;transition:.25s}
+.demo-card:hover{transform:translateY(-5px);border-color:#9be7b2;box-shadow:0 10px 25px #0004}
+.demo-card.link-card{display:block;text-decoration:none;color:inherit}
+.visual{height:165px;background:#194a34;display:flex;align-items:center;justify-content:center;font-size:65px;overflow:hidden}
+.visual img{width:100%;height:100%;object-fit:cover;display:block;transition:.3s}
+.demo-card:hover .visual img{transform:scale(1.05)}
 .info{padding:20px}
 .info h3{margin-bottom:10px;color:#b4f2c6}
 .info p{color:#c4d8ca;font-size:14px;line-height:1.5}
 .label{display:inline-block;margin-top:14px;background:#24563b;color:#c6f5d3;padding:6px 10px;border-radius:20px;font-size:11px}
 .view{display:block;margin-top:15px;color:#9be7b2;font-weight:bold}
-footer{text-align:center;padding:25px;background:#0d2b20;color:#b8d5c3}
 .modal{display:none;position:fixed;inset:0;background:#000c;z-index:10;overflow-y:auto;padding:20px}
 .modal-box{max-width:700px;margin:35px auto;background:#f7fff9;color:#183528;border-radius:15px;overflow:hidden}
 .modal-head{background:#164a32;color:white;padding:22px;display:flex;justify-content:space-between;align-items:center}
@@ -39,7 +41,11 @@ footer{text-align:center;padding:25px;background:#0d2b20;color:#b8d5c3}
 .preview h3{margin-top:22px;color:#164a32}
 .preview .sample{background:#e4f3e9;padding:15px;border-radius:9px;margin-top:12px}
 .preview .contact{background:#164a32;color:white;padding:18px;border-radius:9px;margin-top:20px}
-@media(max-width:500px){.hero h1{font-size:28px}header{justify-content:center}}
+footer{text-align:center;padding:25px;background:#0d2b20;color:#b8d5c3}
+@media(max-width:500px){
+.hero h1{font-size:28px}
+header{justify-content:center}
+}
 </style>
 </head>
 
@@ -66,44 +72,98 @@ footer{text-align:center;padding:25px;background:#0d2b20;color:#b8d5c3}
 
 <div class="grid" id="grid">
 
-<div class="demo-card" data-name="restaurant" onclick="openDemo('restaurant')">
-<div class="visual">🍽️</div>
-<div class="info"><h3>Restaurant Website</h3><p>A modern design concept for restaurants with menu and contact sections.</p><span class="label">FOOD & DINING</span><span class="view">View Demo →</span></div>
+<!-- RESTAURANT LIVE WEBSITE -->
+<a class="demo-card link-card" data-name="restaurant"
+href="https://pranavkesharya384-spec.github.io/restaurant-demo-/"
+target="_blank" rel="noopener noreferrer">
+
+<div class="visual">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Beautiful restaurant interior">
 </div>
 
+<div class="info">
+<h3>Restaurant Website</h3>
+<p>A beautiful restaurant website with food menu, gallery, banquet and contact sections.</p>
+<span class="label">FOOD & DINING</span>
+<span class="view">View Live Demo →</span>
+</div>
+</a>
+
+<!-- CAFE -->
 <div class="demo-card" data-name="cafe" onclick="openDemo('cafe')">
 <div class="visual">☕</div>
-<div class="info"><h3>Cafe Website</h3><p>A stylish concept for cafes and coffee shops.</p><span class="label">CAFE</span><span class="view">View Demo →</span></div>
+<div class="info">
+<h3>Cafe Website</h3>
+<p>A stylish concept for cafes and coffee shops.</p>
+<span class="label">CAFE</span>
+<span class="view">View Demo →</span>
+</div>
 </div>
 
+<!-- COACHING -->
 <div class="demo-card" data-name="coaching" onclick="openDemo('coaching')">
 <div class="visual">📚</div>
-<div class="info"><h3>Coaching Website</h3><p>A clean concept for coaching institutes and education.</p><span class="label">EDUCATION</span><span class="view">View Demo →</span></div>
+<div class="info">
+<h3>Coaching Website</h3>
+<p>A clean concept for coaching institutes and education.</p>
+<span class="label">EDUCATION</span>
+<span class="view">View Demo →</span>
+</div>
 </div>
 
+<!-- BOUTIQUE -->
 <div class="demo-card" data-name="boutique" onclick="openDemo('boutique')">
 <div class="visual">👗</div>
-<div class="info"><h3>Boutique Website</h3><p>An elegant concept for fashion and clothing stores.</p><span class="label">FASHION</span><span class="view">View Demo →</span></div>
+<div class="info">
+<h3>Boutique Website</h3>
+<p>An elegant concept for fashion and clothing stores.</p>
+<span class="label">FASHION</span>
+<span class="view">View Demo →</span>
+</div>
 </div>
 
+<!-- CLINIC -->
 <div class="demo-card" data-name="clinic" onclick="openDemo('clinic')">
 <div class="visual">🏥</div>
-<div class="info"><h3>Clinic Website</h3><p>A simple and professional clinic website concept.</p><span class="label">HEALTHCARE</span><span class="view">View Demo →</span></div>
+<div class="info">
+<h3>Clinic Website</h3>
+<p>A simple and professional clinic website concept.</p>
+<span class="label">HEALTHCARE</span>
+<span class="view">View Demo →</span>
+</div>
 </div>
 
+<!-- GYM -->
 <div class="demo-card" data-name="gym" onclick="openDemo('gym')">
 <div class="visual">💪</div>
-<div class="info"><h3>Gym Website</h3><p>A bold concept for gyms and fitness centres.</p><span class="label">FITNESS</span><span class="view">View Demo →</span></div>
+<div class="info">
+<h3>Gym Website</h3>
+<p>A bold concept for gyms and fitness centres.</p>
+<span class="label">FITNESS</span>
+<span class="view">View Demo →</span>
+</div>
 </div>
 
+<!-- REAL ESTATE -->
 <div class="demo-card" data-name="real estate" onclick="openDemo('realestate')">
 <div class="visual">🏡</div>
-<div class="info"><h3>Real Estate Website</h3><p>A modern concept for property listings.</p><span class="label">REAL ESTATE</span><span class="view">View Demo →</span></div>
+<div class="info">
+<h3>Real Estate Website</h3>
+<p>A modern concept for property listings.</p>
+<span class="label">REAL ESTATE</span>
+<span class="view">View Demo →</span>
+</div>
 </div>
 
+<!-- PHOTOGRAPHY -->
 <div class="demo-card" data-name="photography" onclick="openDemo('photo')">
 <div class="visual">📸</div>
-<div class="info"><h3>Photography Website</h3><p>A creative concept for photographers and studios.</p><span class="label">PHOTOGRAPHY</span><span class="view">View Demo →</span></div>
+<div class="info">
+<h3>Photography Website</h3>
+<p>A creative concept for photographers and studios.</p>
+<span class="label">PHOTOGRAPHY</span>
+<span class="view">View Demo →</span>
+</div>
 </div>
 
 </div>
@@ -125,15 +185,6 @@ footer{text-align:center;padding:25px;background:#0d2b20;color:#b8d5c3}
 
 <script>
 const demos = {
-restaurant:{
-title:"Restaurant Demo",
-heading:"Welcome to Our Restaurant",
-intro:"Delicious food, fresh ingredients and a memorable dining experience.",
-one:"Our Menu",
-two:"Special dishes, fresh meals and tasty desserts.",
-three:"Opening Hours",
-four:"Monday to Sunday: 10 AM – 10 PM"
-},
 cafe:{
 title:"Cafe Demo",
 heading:"Your Favourite Coffee Corner",
@@ -212,19 +263,23 @@ document.getElementById("preview").innerHTML=
 document.getElementById("modal").style.display="block";
 document.body.style.overflow="hidden";
 }
+
 function closeDemo(){
 document.getElementById("modal").style.display="none";
 document.body.style.overflow="auto";
 }
+
 function outsideClose(e){
 if(e.target.id==="modal")closeDemo();
 }
+
 document.getElementById("search").addEventListener("input",function(){
 const value=this.value.toLowerCase();
 document.querySelectorAll(".demo-card").forEach(card=>{
 card.style.display=card.dataset.name.includes(value)?"block":"none";
 });
 });
+
 document.getElementById("year").textContent=new Date().getFullYear();
 </script>
 
