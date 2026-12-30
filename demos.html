@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,42 +5,239 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Website Demos | Pranora Studio</title>
 <meta name="description" content="Explore website design demos by Pranora Studio.">
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;background:#071b14;color:#f2fff7}
-header{background:#0d2b20;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
-.logo{font-size:24px;font-weight:bold;color:#9be7b2}
-nav{display:flex;gap:15px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px}
+
+body{
+font-family:Arial,sans-serif;
+background:#071b14;
+color:#f2fff7;
+}
+
+header{
+background:#0d2b20;
+padding:20px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#9be7b2;
+}
+
+nav{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:14px;
+}
+
 nav a:hover{color:#9be7b2}
-.hero{text-align:center;padding:65px 20px 35px}
-.hero h1{font-size:36px;margin-bottom:12px}
-.hero p{color:#b8d5c3;line-height:1.6}
-.container{max-width:1100px;margin:auto;padding:25px 20px 70px}
-.search{display:block;width:100%;padding:14px;border-radius:10px;border:1px solid #315b45;background:#102d21;color:white;margin-bottom:25px;font-size:16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.demo-card{background:#103326;border:1px solid #285a41;border-radius:15px;overflow:hidden;cursor:pointer;transition:.25s}
-.demo-card:hover{transform:translateY(-5px);border-color:#9be7b2;box-shadow:0 10px 25px #0004}
-.demo-card.link-card{display:block;text-decoration:none;color:inherit}
-.visual{height:165px;background:#194a34;display:flex;align-items:center;justify-content:center;font-size:65px;overflow:hidden}
-.visual img{width:100%;height:100%;object-fit:cover;display:block;transition:.3s}
-.demo-card:hover .visual img{transform:scale(1.05)}
+
+.hero{
+text-align:center;
+padding:65px 20px 35px;
+}
+
+.hero h1{
+font-size:36px;
+margin-bottom:12px;
+}
+
+.hero p{
+color:#b8d5c3;
+line-height:1.6;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:25px 20px 70px;
+}
+
+.search{
+display:block;
+width:100%;
+padding:14px;
+border-radius:10px;
+border:1px solid #315b45;
+background:#102d21;
+color:white;
+margin-bottom:25px;
+font-size:16px;
+outline:none;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.demo-card{
+background:#103326;
+border:1px solid #285a41;
+border-radius:15px;
+overflow:hidden;
+cursor:pointer;
+transition:.25s;
+}
+
+.demo-card:hover{
+transform:translateY(-5px);
+border-color:#9be7b2;
+box-shadow:0 10px 25px #0004;
+}
+
+.demo-card.link-card{
+display:block;
+text-decoration:none;
+color:inherit;
+}
+
+.visual{
+height:165px;
+background:#194a34;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:65px;
+overflow:hidden;
+}
+
+.visual img{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+transition:.3s;
+}
+
+.demo-card:hover .visual img{
+transform:scale(1.05);
+}
+
 .info{padding:20px}
-.info h3{margin-bottom:10px;color:#b4f2c6}
-.info p{color:#c4d8ca;font-size:14px;line-height:1.5}
-.label{display:inline-block;margin-top:14px;background:#24563b;color:#c6f5d3;padding:6px 10px;border-radius:20px;font-size:11px}
-.view{display:block;margin-top:15px;color:#9be7b2;font-weight:bold}
-.modal{display:none;position:fixed;inset:0;background:#000c;z-index:10;overflow-y:auto;padding:20px}
-.modal-box{max-width:700px;margin:35px auto;background:#f7fff9;color:#183528;border-radius:15px;overflow:hidden}
-.modal-head{background:#164a32;color:white;padding:22px;display:flex;justify-content:space-between;align-items:center}
-.close{background:#fff;color:#17452f;border:0;border-radius:7px;padding:9px 13px;font-size:16px;cursor:pointer}
-.preview{padding:28px}
-.preview h2{font-size:28px;margin-bottom:12px;color:#164a32}
-.preview p{line-height:1.7;margin:12px 0}
-.preview h3{margin-top:22px;color:#164a32}
-.preview .sample{background:#e4f3e9;padding:15px;border-radius:9px;margin-top:12px}
-.preview .contact{background:#164a32;color:white;padding:18px;border-radius:9px;margin-top:20px}
-footer{text-align:center;padding:25px;background:#0d2b20;color:#b8d5c3}
+
+.info h3{
+margin-bottom:10px;
+color:#b4f2c6;
+}
+
+.info p{
+color:#c4d8ca;
+font-size:14px;
+line-height:1.5;
+}
+
+.label{
+display:inline-block;
+margin-top:14px;
+background:#24563b;
+color:#c6f5d3;
+padding:6px 10px;
+border-radius:20px;
+font-size:11px;
+}
+
+.view{
+display:block;
+margin-top:15px;
+color:#9be7b2;
+font-weight:bold;
+}
+
+.modal{
+display:none;
+position:fixed;
+inset:0;
+background:#000c;
+z-index:10;
+overflow-y:auto;
+padding:20px;
+}
+
+.modal-box{
+max-width:700px;
+margin:35px auto;
+background:#f7fff9;
+color:#183528;
+border-radius:15px;
+overflow:hidden;
+}
+
+.modal-head{
+background:#164a32;
+color:white;
+padding:22px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.close{
+background:#fff;
+color:#17452f;
+border:0;
+border-radius:7px;
+padding:9px 13px;
+font-size:16px;
+cursor:pointer;
+}
+
+.preview{
+padding:28px;
+}
+
+.preview h2{
+font-size:28px;
+margin-bottom:12px;
+color:#164a32;
+}
+
+.preview p{
+line-height:1.7;
+margin:12px 0;
+}
+
+.preview h3{
+margin-top:22px;
+color:#164a32;
+}
+
+.preview .sample{
+background:#e4f3e9;
+padding:15px;
+border-radius:9px;
+margin-top:12px;
+}
+
+.preview .contact{
+background:#164a32;
+color:white;
+padding:18px;
+border-radius:9px;
+margin-top:20px;
+}
+
+footer{
+text-align:center;
+padding:25px;
+background:#0d2b20;
+color:#b8d5c3;
+}
+
 @media(max-width:500px){
 .hero h1{font-size:28px}
 header{justify-content:center}
@@ -53,6 +249,7 @@ header{justify-content:center}
 
 <header>
 <div class="logo">Pranora Studio</div>
+
 <nav>
 <a href="index.html">Home</a>
 <a href="demos.html">Demos</a>
@@ -68,17 +265,21 @@ header{justify-content:center}
 </section>
 
 <main class="container">
+
 <input class="search" id="search" type="text" placeholder="Search demos...">
 
 <div class="grid" id="grid">
 
 <!-- RESTAURANT LIVE WEBSITE -->
-<a class="demo-card link-card" data-name="restaurant"
+<a class="demo-card link-card"
+data-name="restaurant food dining"
 href="https://pranavkesharya384-spec.github.io/restaurant-demo-/"
-target="_blank" rel="noopener noreferrer">
+target="_blank"
+rel="noopener noreferrer">
 
 <div class="visual">
-<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Beautiful restaurant interior">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85"
+alt="Beautiful restaurant interior">
 </div>
 
 <div class="info">
@@ -90,8 +291,12 @@ target="_blank" rel="noopener noreferrer">
 </a>
 
 <!-- CAFE -->
-<div class="demo-card" data-name="cafe" onclick="openDemo('cafe')">
+<div class="demo-card"
+data-name="cafe coffee bakery"
+onclick="openDemo('cafe')">
+
 <div class="visual">☕</div>
+
 <div class="info">
 <h3>Cafe Website</h3>
 <p>A stylish concept for cafes and coffee shops.</p>
@@ -99,37 +304,31 @@ target="_blank" rel="noopener noreferrer">
 <span class="view">View Demo →</span>
 </div>
 </div>
-<!-- COACHING LIVE DEMO -->
-<div class="card" data-name="coaching education school institute">
 
-    <div class="preview education">
-        🎓
-    </div>
+<!-- COACHING LIVE WEBSITE -->
+<a class="demo-card link-card"
+data-name="coaching education school institute"
+href="https://pranavkesharya384-spec.github.io/coaching_demo/"
+target="_blank"
+rel="noopener noreferrer">
 
-    <div class="card-body">
+<div class="visual">🎓</div>
 
-        <div class="category">Education</div>
-
-        <h3>Coaching Website</h3>
-
-        <p>
-            Professional educational website for coaching institutes
-            and learning centres.
-        </p>
-
-        <a class="btn live"
-           href="https://pranavkesharya384-spec.github.io/coaching_demo/"
-           target="_blank"
-           rel="noopener">
-           View Live Demo ↗
-        </a>
-
-    </div>
+<div class="info">
+<h3>Coaching Website</h3>
+<p>A professional coaching website with courses, student information and admission details.</p>
+<span class="label">EDUCATION</span>
+<span class="view">View Live Demo →</span>
 </div>
+</a>
 
 <!-- BOUTIQUE -->
-<div class="demo-card" data-name="boutique" onclick="openDemo('boutique')">
+<div class="demo-card"
+data-name="boutique fashion clothing"
+onclick="openDemo('boutique')">
+
 <div class="visual">👗</div>
+
 <div class="info">
 <h3>Boutique Website</h3>
 <p>An elegant concept for fashion and clothing stores.</p>
@@ -139,8 +338,12 @@ target="_blank" rel="noopener noreferrer">
 </div>
 
 <!-- CLINIC -->
-<div class="demo-card" data-name="clinic" onclick="openDemo('clinic')">
+<div class="demo-card"
+data-name="clinic doctor healthcare medical"
+onclick="openDemo('clinic')">
+
 <div class="visual">🏥</div>
+
 <div class="info">
 <h3>Clinic Website</h3>
 <p>A simple and professional clinic website concept.</p>
@@ -150,8 +353,12 @@ target="_blank" rel="noopener noreferrer">
 </div>
 
 <!-- GYM -->
-<div class="demo-card" data-name="gym" onclick="openDemo('gym')">
+<div class="demo-card"
+data-name="gym fitness health workout"
+onclick="openDemo('gym')">
+
 <div class="visual">💪</div>
+
 <div class="info">
 <h3>Gym Website</h3>
 <p>A bold concept for gyms and fitness centres.</p>
@@ -161,8 +368,12 @@ target="_blank" rel="noopener noreferrer">
 </div>
 
 <!-- REAL ESTATE -->
-<div class="demo-card" data-name="real estate" onclick="openDemo('realestate')">
+<div class="demo-card"
+data-name="real estate property house home"
+onclick="openDemo('realestate')">
+
 <div class="visual">🏡</div>
+
 <div class="info">
 <h3>Real Estate Website</h3>
 <p>A modern concept for property listings.</p>
@@ -172,8 +383,12 @@ target="_blank" rel="noopener noreferrer">
 </div>
 
 <!-- PHOTOGRAPHY -->
-<div class="demo-card" data-name="photography" onclick="openDemo('photo')">
+<div class="demo-card"
+data-name="photography camera portfolio"
+onclick="openDemo('photo')">
+
 <div class="visual">📸</div>
+
 <div class="info">
 <h3>Photography Website</h3>
 <p>A creative concept for photographers and studios.</p>
@@ -185,13 +400,18 @@ target="_blank" rel="noopener noreferrer">
 </div>
 </main>
 
+<!-- POPUP PREVIEW -->
 <div class="modal" id="modal" onclick="outsideClose(event)">
+
 <div class="modal-box">
+
 <div class="modal-head">
 <h2 id="demoTitle">Demo Preview</h2>
 <button class="close" onclick="closeDemo()">Close ✕</button>
 </div>
+
 <div class="preview" id="preview"></div>
+
 </div>
 </div>
 
@@ -200,7 +420,9 @@ target="_blank" rel="noopener noreferrer">
 </footer>
 
 <script>
+
 const demos = {
+
 cafe:{
 title:"Cafe Demo",
 heading:"Your Favourite Coffee Corner",
@@ -210,6 +432,7 @@ two:"Coffee, tea, sandwiches and fresh bakery items.",
 three:"Visit Our Cafe",
 four:"Come and enjoy a cup of your favourite coffee."
 },
+
 coaching:{
 title:"Coaching Demo",
 heading:"Learn Today, Lead Tomorrow",
@@ -219,6 +442,7 @@ two:"School subjects, test preparation and skill development.",
 three:"Admissions",
 four:"Contact our team to learn about admission details."
 },
+
 boutique:{
 title:"Boutique Demo",
 heading:"Style That Speaks",
@@ -228,6 +452,7 @@ two:"Traditional wear, modern outfits and seasonal styles.",
 three:"Visit Our Store",
 four:"Explore our latest fashion collection."
 },
+
 clinic:{
 title:"Clinic Demo",
 heading:"Care That Comes First",
@@ -237,6 +462,7 @@ two:"Consultation, general checkups and patient support.",
 three:"Appointments",
 four:"Contact the clinic to enquire about appointments."
 },
+
 gym:{
 title:"Gym Demo",
 heading:"Welcome to Fitness Club",
@@ -246,6 +472,7 @@ two:"Training areas, group activities and fitness guidance.",
 three:"Membership",
 four:"Contact us to learn about membership options."
 },
+
 realestate:{
 title:"Real Estate Demo",
 heading:"Find a Place to Call Home",
@@ -255,6 +482,7 @@ two:"Residential homes, apartments and commercial spaces.",
 three:"Contact Our Team",
 four:"Enquire about properties and viewing information."
 },
+
 photo:{
 title:"Photography Demo",
 heading:"Capturing Special Moments",
@@ -264,39 +492,66 @@ two:"Portraits, events, celebrations and creative photography.",
 three:"Book a Session",
 four:"Contact us to enquire about photography sessions."
 }
+
 };
 
 function openDemo(key){
+
 const d=demos[key];
+
 if(!d)return;
+
 document.getElementById("demoTitle").textContent=d.title;
+
 document.getElementById("preview").innerHTML=
 '<h2>'+d.heading+'</h2>'+
 '<p>'+d.intro+'</p>'+
 '<div class="sample"><h3>'+d.one+'</h3><p>'+d.two+'</p></div>'+
 '<div class="sample"><h3>'+d.three+'</h3><p>'+d.four+'</p></div>'+
 '<div class="contact"><h3>Get in Touch</h3><p>This is a sample website concept created by Pranora Studio.</p></div>';
+
 document.getElementById("modal").style.display="block";
+
 document.body.style.overflow="hidden";
+
 }
 
 function closeDemo(){
+
 document.getElementById("modal").style.display="none";
+
 document.body.style.overflow="auto";
+
 }
 
 function outsideClose(e){
+
 if(e.target.id==="modal")closeDemo();
+
 }
 
 document.getElementById("search").addEventListener("input",function(){
+
 const value=this.value.toLowerCase();
+
 document.querySelectorAll(".demo-card").forEach(card=>{
-card.style.display=card.dataset.name.includes(value)?"block":"none";
+
+const name=card.dataset.name.toLowerCase();
+
+card.style.display=name.includes(value)?"block":"none";
+
 });
+
+});
+
+document.addEventListener("keydown",function(e){
+
+if(e.key==="Escape")closeDemo();
+
 });
 
 document.getElementById("year").textContent=new Date().getFullYear();
+
 </script>
 
 </body>
